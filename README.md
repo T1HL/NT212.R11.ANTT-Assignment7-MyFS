@@ -23,5 +23,6 @@ python myfs_cli.py --help
 ## Tài liệu chi tiết
 
 * Bản thiết kế kiến trúc gốc: [MyFS.md](MyFS.md)
+* Kiến trúc & hàm ý chức năng các tệp mã nguồn: [KIEN_TRUC_MA_NGUON.md](KIEN_TRUC_MA_NGUON.md)
 * Hướng dẫn cài đặt, sử dụng & bảng kiểm thử: [HUONG_DAN_SU_DUNG.md](HUONG_DAN_SU_DUNG.md)
 * Báo cáo kết quả kiểm thử từng bước kèm 10 ảnh chụp CLI thực tế: [BAO_CAO_KIEM_THU.md](BAO_CAO_KIEM_THU.md)
