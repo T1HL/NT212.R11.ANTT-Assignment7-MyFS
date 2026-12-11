@@ -1,0 +1,5 @@
+# Các thư viện Python cần thiết cho hệ thống tập tin MyFS, kiểm thử và chụp ảnh CLI
+cryptography>=44.0.0
+rich>=13.0.0
+Pillow>=10.0.0
+pytest>=8.0.0

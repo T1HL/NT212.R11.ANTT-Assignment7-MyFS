@@ -1,0 +1,54 @@
+# ==============================================================================
+# .gitignore - Loại trừ các tệp nhạy cảm, tệp container/khóa sinh ra khi chạy
+#              và các tệp tạm không nên đưa lên Git repository
+# ==============================================================================
+
+# 1. Tệp container dữ liệu & tệp khóa mật mã nhạy cảm của MyFS
+*.DRI
+*.dri
+*.KEY
+*.key
+*.myfs_tmp
+
+# 2. Thư mục làm việc tạm & dữ liệu kiểm thử
+demo_work/
+test_artifacts/
+tmp/
+temp/
+*.tmp
+*.bak
+*.log
+
+# 3. Bộ nhớ đệm và môi trường ảo Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+ENV/
+dist/
+build/
+*.egg-info/
+
+# 4. Tệp cấu hình bí mật & IDE / hệ điều hành
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# 5. Tài liệu nhị phân ngoài phạm vi mã nguồn
+*.docx
+*.pdf
+
+# Lưu ý: Giữ lại docs/screenshots/*.png để ảnh minh họa hiển thị trong BAO_CAO_KIEM_THU.md
+!docs/
+!docs/screenshots/
+!docs/screenshots/*.png
